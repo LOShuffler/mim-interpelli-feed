@@ -6,8 +6,8 @@
     "startUrl": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti"
   },
   "status": "success",
-  "retrievedAt": "2026-11-28T20:05:10.381Z",
-  "completedAt": "2026-11-28T20:05:46.314Z",
+  "retrievedAt": "2026-11-28T21:05:19.520Z",
+  "completedAt": "2026-11-28T21:05:56.406Z",
   "index": {
     "status": 200,
     "finalUrl": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
@@ -3089,7 +3089,7 @@
           "httpStatus": 403,
           "title": "Access Denied",
           "subtitle": "",
-          "text": "Access Denied You don't have permission to access \"http://web.spaggiari.eu/sdg2/Interpelli/LOME0003/58e58770-2f93-4752-bf7e-67e69729f2b7\" on this server. Reference #18.8a71cd17.1795896322.7080d7bc https://errors.edgesuite.net/18.8a71cd17.1795896322.7080d7bc"
+          "text": "Access Denied You don't have permission to access \"http://web.spaggiari.eu/sdg2/Interpelli/LOME0003/58e58770-2f93-4752-bf7e-67e69729f2b7\" on this server. Reference #18.78a61702.1795899931.2d763896 https://errors.edgesuite.net/18.78a61702.1795899931.2d763896"
         }
       ],
       "attachments": []
@@ -3153,7 +3153,7 @@
           "httpStatus": 403,
           "title": "Access Denied",
           "subtitle": "",
-          "text": "Access Denied You don't have permission to access \"http://web.spaggiari.eu/sdg2/Interpelli/LOME0014/6129f323-31aa-4b60-99cf-7a22f3cc4b78\" on this server. Reference #18.8a71cd17.1795896336.708220c1 https://errors.edgesuite.net/18.8a71cd17.1795896336.708220c1"
+          "text": "Access Denied You don't have permission to access \"http://web.spaggiari.eu/sdg2/Interpelli/LOME0014/6129f323-31aa-4b60-99cf-7a22f3cc4b78\" on this server. Reference #18.78a61702.1795899945.2d765d04 https://errors.edgesuite.net/18.78a61702.1795899945.2d765d04"
         }
       ],
       "attachments": []
